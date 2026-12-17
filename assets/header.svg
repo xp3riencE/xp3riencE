@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="t d">
+  <title id="t">xp3riencE</title>
+  <desc id="d">Neon grid banner: AI developer, cyber security, cloud and API engineering.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="0.6" stop-color="#01121c"/>
+      <stop offset="0.62" stop-color="#000000"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="floorFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity="1"/>
+      <stop offset="0.35" stop-color="#000" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00f0ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#00f0ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="2.4" result="b1"/>
+      <feGaussianBlur stdDeviation="7" result="b2"/>
+      <feMerge><feMergeNode in="b2"/><feMergeNode in="b1"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-10%" y="-200%" width="120%" height="500%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <clipPath id="floor"><rect x="0" y="232" width="1200" height="148"/></clipPath>
+    <clipPath id="typing">
+      <rect x="230" y="176" width="0" height="40">
+        <animate attributeName="width" values="0;740;740;0" keyTimes="0;0.35;0.9;1" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0 0 1 1;0.4 0 0.6 1"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <style>
+    .grid-h { stroke: #00f0ff; stroke-width: 1.4; animation: run 3.2s cubic-bezier(.55,0,.9,.5) infinite; opacity: 0; }
+    .grid-v { stroke: #00f0ff; stroke-width: 1; opacity: .45; }
+    .h2 { animation-delay: -.4s } .h3 { animation-delay: -.8s } .h4 { animation-delay: -1.2s }
+    .h5 { animation-delay: -1.6s } .h6 { animation-delay: -2s } .h7 { animation-delay: -2.4s } .h8 { animation-delay: -2.8s }
+    @keyframes run { 0% { transform: translateY(0); opacity: 0 } 15% { opacity: .9 } 100% { transform: translateY(150px); opacity: .9 } }
+    .title { font: 800 92px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 16px; fill: #001a1f; stroke: #00f0ff; stroke-width: 2.2; animation: flicker 7s infinite; }
+    @keyframes flicker { 0%, 18%, 22%, 62%, 64%, 100% { opacity: 1 } 20%, 63% { opacity: .35 } }
+    .sub { font: 600 21px 'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace; letter-spacing: 4px; fill: #bdf9ff; }
+    .accent { fill: #ff9a00; }
+    .hud { font: 500 12px 'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace; letter-spacing: 2px; fill: #00f0ff; opacity: .8; }
+    .hud-o { fill: #ff9a00; }
+    .bracket { stroke: #00f0ff; stroke-width: 2; fill: none; opacity: .8; }
+    .cycle-c { stroke: #00f0ff; stroke-width: 3.5; fill: none; stroke-linecap: round; stroke-dasharray: 260 2400; animation: race 5.5s linear infinite; }
+    .cycle-o { stroke: #ff9a00; stroke-width: 3.5; fill: none; stroke-linecap: round; stroke-dasharray: 260 2400; animation: race 6.5s linear infinite; animation-delay: -2.5s; }
+    @keyframes race { from { stroke-dashoffset: 260 } to { stroke-dashoffset: -2400 } }
+    .blink { animation: blink 1s steps(2, start) infinite; }
+    @keyframes blink { to { visibility: hidden } }
+    .pulse { animation: pulse 3s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: .55 } 50% { opacity: 1 } }
+    .scan { animation: scan 6s linear infinite; }
+    @keyframes scan { from { transform: translateY(-40px) } to { transform: translateY(420px) } }
+  </style>
+
+  <rect width="1200" height="380" fill="url(#sky)"/>
+
+  <!-- distant skyline made of thin light -->
+  <g stroke="#00f0ff" stroke-width="1" fill="none" opacity=".35">
+    <path d="M0 232 L70 232 L70 214 L110 214 L110 222 L160 222 L160 200 L190 200 L190 232 L300 232 L300 210 L330 210 L330 190 L350 190 L350 232"/>
+    <path d="M850 232 L870 232 L870 196 L900 196 L900 216 L960 216 L960 204 L990 204 L990 232 L1080 232 L1080 212 L1130 212 L1130 232 L1200 232"/>
+  </g>
+
+  <!-- horizon glow -->
+  <ellipse cx="600" cy="232" rx="620" ry="34" fill="url(#halo)" class="pulse"/>
+  <line x1="0" y1="232" x2="1200" y2="232" stroke="#00f0ff" stroke-width="2" filter="url(#glow)"/>
+
+  <!-- perspective grid floor -->
+  <g clip-path="url(#floor)">
+    <g>
+      <line class="grid-v" x1="600" y1="232" x2="-1800" y2="380"/>
+      <line class="grid-v" x1="600" y1="232" x2="-1200" y2="380"/>
+      <line class="grid-v" x1="600" y1="232" x2="-700" y2="380"/>
+      <line class="grid-v" x1="600" y1="232" x2="-300" y2="380"/>
+      <line class="grid-v" x1="600" y1="232" x2="40" y2="380"/>
+      <line class="grid-v" x1="600" y1="232" x2="330" y2="380"/>
+      <line class="grid-v" x1="600" y1="232" x2="600" y2="380"/>
+      <line class="grid-v" x1="600" y1="232" x2="870" y2="380"/>
+      <line class="grid-v" x1="600" y1="232" x2="1160" y2="380"/>
+      <line class="grid-v" x1="600" y1="232" x2="1500" y2="380"/>
+      <line class="grid-v" x1="600" y1="232" x2="1900" y2="380"/>
+      <line class="grid-v" x1="600" y1="232" x2="2400" y2="380"/>
+      <line class="grid-v" x1="600" y1="232" x2="3000" y2="380"/>
+    </g>
+    <g>
+      <line class="grid-h" x1="0" y1="232" x2="1200" y2="232"/>
+      <line class="grid-h h2" x1="0" y1="232" x2="1200" y2="232"/>
+      <line class="grid-h h3" x1="0" y1="232" x2="1200" y2="232"/>
+      <line class="grid-h h4" x1="0" y1="232" x2="1200" y2="232"/>
+      <line class="grid-h h5" x1="0" y1="232" x2="1200" y2="232"/>
+      <line class="grid-h h6" x1="0" y1="232" x2="1200" y2="232"/>
+      <line class="grid-h h7" x1="0" y1="232" x2="1200" y2="232"/>
+      <line class="grid-h h8" x1="0" y1="232" x2="1200" y2="232"/>
+    </g>
+    <!-- light cycles racing on the grid -->
+    <path class="cycle-o" d="M-40 352 L420 352 L420 318 L760 318 L760 362 L1260 362" filter="url(#glow)"/>
+    <path class="cycle-c" d="M1240 300 L880 300 L880 340 L300 340 L300 290 L-60 290" filter="url(#glow)"/>
+    <rect x="0" y="232" width="1200" height="148" fill="url(#floorFade)"/>
+  </g>
+
+  <!-- title -->
+  <text x="600" y="152" text-anchor="middle" class="title" filter="url(#glow)">xp3riencE</text>
+
+  <!-- typed subtitle -->
+  <g clip-path="url(#typing)">
+    <text x="600" y="203" text-anchor="middle" class="sub">AI DEVELOPER <tspan class="accent">◆</tspan> CYBER SECURITY <tspan class="accent">◆</tspan> CLOUD <tspan class="accent">◆</tspan> API</text>
+  </g>
+
+  <!-- HUD corners -->
+  <path class="bracket" d="M24 52 L24 24 L52 24"/>
+  <path class="bracket" d="M1148 24 L1176 24 L1176 52"/>
+  <path class="bracket" d="M24 300 L24 356 L52 356" opacity=".4"/>
+  <path class="bracket" d="M1148 356 L1176 356 L1176 300" opacity=".4"/>
+  <text x="64" y="40" class="hud">SYS://GRID <tspan class="hud-o">ONLINE</tspan><tspan class="blink"> █</tspan></text>
+  <text x="1136" y="40" text-anchor="end" class="hud">USER: xp3riencE · ACCESS LEVEL: <tspan class="hud-o">ROOT</tspan></text>
+  <text x="600" y="50" text-anchor="middle" class="hud" opacity=".6">GREETINGS, PROGRAM.</text>
+
+  <!-- scanline -->
+  <rect class="scan" x="0" y="0" width="1200" height="2" fill="#00f0ff" opacity=".12"/>
+</svg>

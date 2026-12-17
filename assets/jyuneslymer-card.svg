@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="t d">
+  <title id="t">JyuneslyMer</title>
+  <desc id="d">JyuneslyMer: AI-powered protection layer for cloud object storage. Stops exfiltration, ransomware, brute force, mass deletion, enumeration and credential misuse in real time.</desc>
+  <defs>
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowS" x="-5%" y="-30%" width="110%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feFlood flood-color="#00f0ff" flood-opacity=".55"/><feComposite in2="b" operator="in" result="c"/>
+      <feMerge><feMergeNode in="c"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020d14"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <pattern id="mesh" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0 L0 0 L0 24" fill="none" stroke="#00f0ff" stroke-width=".5" opacity=".12"/>
+    </pattern>
+    <clipPath id="inside"><path d="M30 10 L970 10 L990 30 L990 300 L970 320 L30 320 L10 300 L10 30 Z"/></clipPath>
+  </defs>
+  <style>
+    .frame { fill: none; stroke: #00f0ff; stroke-width: 2; opacity: .55; }
+    .runner { fill: none; stroke: #00f0ff; stroke-width: 3; stroke-dasharray: 180 2400; animation: run 6s linear infinite; }
+    .runner-o { fill: none; stroke: #ff9a00; stroke-width: 3; stroke-dasharray: 120 2400; animation: run 6s linear infinite; animation-delay: -3s; }
+    @keyframes run { from { stroke-dashoffset: 0 } to { stroke-dashoffset: -2580 } }
+    .name { font: 800 46px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 6px; fill: #e6fdff; }
+    .tag { font: 500 17px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #8fe9f2; }
+    .mono { font: 600 12px 'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace; letter-spacing: 2px; }
+    .label { fill: #00f0ff; }
+    .orange { fill: #ff9a00; }
+    .val { font: 700 22px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
+    .chip { fill: #001c22; stroke: #00f0ff; stroke-width: 1; opacity: .9; }
+    .chip-t { font: 600 11px 'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace; letter-spacing: 1.5px; fill: #bdf9ff; }
+    .scan { animation: scan 4.5s ease-in-out infinite; }
+    @keyframes scan { 0% { transform: translateY(0); opacity: 0 } 10% { opacity: .1 } 90% { opacity: .1 } 100% { transform: translateY(300px); opacity: 0 } }
+    .led { animation: led 1.6s ease-in-out infinite; }
+    @keyframes led { 0%, 100% { opacity: .3 } 50% { opacity: 1 } }
+    .bar { animation: grow 2.2s ease-out infinite alternate; transform-box: fill-box; transform-origin: left; }
+    @keyframes grow { from { transform: scaleX(.2) } to { transform: scaleX(1) } }
+  </style>
+
+  <path d="M30 10 L970 10 L990 30 L990 300 L970 320 L30 320 L10 300 L10 30 Z" fill="url(#bg)"/>
+  <rect x="10" y="10" width="980" height="310" fill="url(#mesh)" clip-path="url(#inside)"/>
+  <g clip-path="url(#inside)"><rect class="scan" x="10" y="10" width="980" height="3" fill="#00f0ff"/></g>
+
+  <path class="frame" d="M30 10 L970 10 L990 30 L990 300 L970 320 L30 320 L10 300 L10 30 Z"/>
+  <path class="runner" filter="url(#glow)" d="M30 10 L970 10 L990 30 L990 300 L970 320 L30 320 L10 300 L10 30 Z"/>
+  <path class="runner-o" filter="url(#glow)" d="M30 10 L970 10 L990 30 L990 300 L970 320 L30 320 L10 300 L10 30 Z"/>
+
+  <!-- header -->
+  <circle class="led" cx="50" cy="48" r="5" fill="#ff9a00" filter="url(#glow)"/>
+  <text x="66" y="52" class="mono label">FEATURED PROGRAM · OPEN SOURCE · MIT</text>
+  <text x="950" y="52" text-anchor="end" class="mono orange">STATUS: DEFENDING</text>
+
+  <text x="44" y="112" class="name" filter="url(#glowS)">JyuneslyMer</text>
+  <text x="46" y="142" class="tag">AI-powered shield for cloud object storage — detects and stops attacks in real time,</text>
+  <text x="46" y="164" class="tag">before a single byte leaves the bucket.</text>
+
+  <!-- stats -->
+  <g transform="translate(46 192)">
+    <text class="mono label">DETECTION</text>
+    <text y="28" class="val">3-layer hybrid AI</text>
+    <text y="46" class="mono orange" style="font-size:10px">RULES · ANOMALY · CLASSIFIER</text>
+  </g>
+  <g transform="translate(296 192)">
+    <text class="mono label">ENCRYPTION</text>
+    <text y="28" class="val">AES-256-GCM</text>
+    <text y="46" class="mono orange" style="font-size:10px">ENVELOPE · PER-OBJECT KEYS</text>
+  </g>
+  <g transform="translate(546 192)">
+    <text class="mono label">RESPONSE</text>
+    <text y="28" class="val">Ban · Revoke · Lock</text>
+    <text y="46" class="mono orange" style="font-size:10px">AUTOMATED · MILLISECONDS</text>
+  </g>
+  <g transform="translate(796 192)">
+    <text class="mono label">THREAT LEVEL</text>
+    <rect y="14" width="150" height="8" fill="#002a31"/>
+    <rect class="bar" y="14" width="150" height="8" fill="#ff9a00"/>
+    <text y="46" class="mono orange" style="font-size:10px">NEUTRALIZED</text>
+  </g>
+
+  <!-- threat chips -->
+  <g transform="translate(46 262)">
+    <rect class="chip" width="118" height="26" rx="3"/><text x="59" y="17" text-anchor="middle" class="chip-t">EXFILTRATION</text>
+    <rect class="chip" x="128" width="108" height="26" rx="3"/><text x="182" y="17" text-anchor="middle" class="chip-t">RANSOMWARE</text>
+    <rect class="chip" x="246" width="112" height="26" rx="3"/><text x="302" y="17" text-anchor="middle" class="chip-t">BRUTE FORCE</text>
+    <rect class="chip" x="368" width="128" height="26" rx="3"/><text x="432" y="17" text-anchor="middle" class="chip-t">MASS DELETION</text>
+    <rect class="chip" x="506" width="118" height="26" rx="3"/><text x="565" y="17" text-anchor="middle" class="chip-t">ENUMERATION</text>
+    <rect class="chip" x="634" width="172" height="26" rx="3"/><text x="720" y="17" text-anchor="middle" class="chip-t">CREDENTIAL MISUSE</text>
+    <text x="904" y="18" text-anchor="end" class="mono orange">▶ VIEW</text>
+  </g>
+</svg>

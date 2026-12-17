@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00f0ff" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#00f0ff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-200%" width="200%" height="500%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .dot { animation: travel 4s cubic-bezier(.6,0,.4,1) infinite alternate; }
+    @keyframes travel { from { transform: translateX(0) } to { transform: translateX(1100px) } }
+  </style>
+  <line x1="0" y1="12" x2="1200" y2="12" stroke="url(#g)" stroke-width="1.5"/>
+  <g class="dot" filter="url(#glow)">
+    <rect x="40" y="10.5" width="60" height="3" rx="1.5" fill="#ff9a00"/>
+  </g>
+  <path d="M592 6 L600 12 L592 18 M608 6 L600 12 L608 18" stroke="#00f0ff" stroke-width="1.5" fill="none" opacity=".8"/>
+</svg>
