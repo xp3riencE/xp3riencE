@@ -34,18 +34,18 @@ cloud storage — where they make decisions in milliseconds.
 
 ## `> featured_program`
 
-<a href="https://github.com/xp3riencE/JyuneslyMer">
-  <img src="assets/jyuneslymer-card.svg" width="100%" alt="JyuneslyMer — AI-powered protection layer for cloud object storage"/>
+<a href="https://github.com/xp3riencE/GridWarden">
+  <img src="assets/gridwarden-card.svg" width="100%" alt="GridWarden — AI-powered protection layer for cloud object storage"/>
 </a>
 
-**[JyuneslyMer](https://github.com/xp3riencE/JyuneslyMer)** is my open-source shield for cloud data.
+**[GridWarden](https://github.com/xp3riencE/GridWarden)** is my open-source shield for cloud data — a warden for the grid where your data lives.
 Every request to the storage passes through a security gateway; a hybrid AI engine (explainable rules +
 Isolation Forest / autoencoder anomaly detection + a gradient-boosted attack classifier) scores it in
 about a millisecond, and the response engine bans the attacker, revokes stolen keys or locks the bucket
 *before* the data leaves. Everything is encrypted with AES-256-GCM on the way in, so a stolen bucket is
 just noise.
 
-`pip install jyuneslymer` · `docker pull ghcr.io/xp3rience/jyuneslymer` · [releases](https://github.com/xp3riencE/JyuneslyMer/releases)
+`pip install gridwarden` · `docker pull ghcr.io/xp3rience/gridwarden` · [releases](https://github.com/xp3riencE/GridWarden/releases)
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -78,7 +78,7 @@ just noise.
 ## `> connect`
 
 - 💼 **Freelance:** AI systems, security tooling, APIs and custom software — open an issue or reach out through GitHub.
-- 🤝 **Collaboration:** issues, ideas and pull requests on [JyuneslyMer](https://github.com/xp3riencE/JyuneslyMer) are welcome.
+- 🤝 **Collaboration:** issues, ideas and pull requests on [GridWarden](https://github.com/xp3riencE/GridWarden) are welcome.
 
 <details>
 <summary>🇹🇷 Türkçe</summary>
@@ -87,7 +87,7 @@ just noise.
 
 Yapay zekâ ile siber güvenliğin kesiştiği yerde çalışıyorum: modellere *normalin* neye benzediğini
 öğretip normal olmayanı yakalatıyor, bu modelleri ağ geçitleri, API'ler ve bulut depolama gibi gerçek
-altyapılara bağlıyorum. Öne çıkan projem **JyuneslyMer**, buluttaki verileri sızıntı, fidye yazılımı,
+altyapılara bağlıyorum. Öne çıkan projem **GridWarden**, buluttaki verileri sızıntı, fidye yazılımı,
 kaba kuvvet ve toplu silme saldırılarına karşı gerçek zamanlı koruyan açık kaynaklı, yapay zekâ tabanlı
 bir güvenlik katmanı. Serbest çalışma tekliflerine açığım.
 

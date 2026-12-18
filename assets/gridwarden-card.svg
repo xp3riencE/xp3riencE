@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="t d">
-  <title id="t">JyuneslyMer</title>
-  <desc id="d">JyuneslyMer: AI-powered protection layer for cloud object storage. Stops exfiltration, ransomware, brute force, mass deletion, enumeration and credential misuse in real time.</desc>
+  <title id="t">GridWarden</title>
+  <desc id="d">GridWarden: AI-powered protection layer for cloud object storage. Stops exfiltration, ransomware, brute force, mass deletion, enumeration and credential misuse in real time.</desc>
   <defs>
     <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
       <feGaussianBlur stdDeviation="2.5" result="b"/>
@@ -54,7 +54,7 @@
   <text x="66" y="52" class="mono label">FEATURED PROGRAM · OPEN SOURCE · MIT</text>
   <text x="950" y="52" text-anchor="end" class="mono orange">STATUS: DEFENDING</text>
 
-  <text x="44" y="112" class="name" filter="url(#glowS)">JyuneslyMer</text>
+  <text x="44" y="112" class="name" filter="url(#glowS)">GridWarden</text>
   <text x="46" y="142" class="tag">AI-powered shield for cloud object storage — detects and stops attacks in real time,</text>
   <text x="46" y="164" class="tag">before a single byte leaves the bucket.</text>
 
